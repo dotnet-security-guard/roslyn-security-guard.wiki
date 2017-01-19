@@ -3,7 +3,7 @@
 ​​In order to **use**, **activate** or **update** Dot​​Net Security Guard ruleset for a C# project on Visual Studio, you have to do the following:
 
 ## Part 1 - How to generate the analyzer
-1. Download the latest version of the **Roslyn Security Guard** at ​​https://github.com/dotnet-security-guard/roslyn-security-guard​​​​​​​​​​​​​​​
+1. Download the latest version of the **Roslyn Security Guard** at https://github.com/dotnet-security-guard/roslyn-security-guard
 2. Open the **Roslyn Security Guard** project
 3. In the **Solution Explorer**, right click on **RoslynSecurityGuard.vsix** and set as **Start Up Project**
 4. Build the project in order to compile the analyzer's DLL
